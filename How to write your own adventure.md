@@ -1,4 +1,4 @@
-# the Mythic Game Master Emulator Obsidian Plugin
+# The Mythic Game Master Emulator Obsidian Plugin
 This plugin helps with using the Mythic Game Master Emulator to play solo role-playing games.
 
 This assumes that you have a copy of Tana Pigeon's *Mythic Game Master Emulator* (2nd ed.), Word Mill Games, 2026, Riverside CA. If not, buy a copy. See https://www.wordmillgames.com/ for further information.
