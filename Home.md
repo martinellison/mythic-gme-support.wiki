@@ -1,4 +1,6 @@
-# Plugin to support Mythic Game Master Emulator
+# Mythic GME Support
+
+## Plugin to support Mythic Game Master Emulator
 
 This plugin is used to support the Mythic Game Master Emulator on Obsidian.
 
@@ -8,7 +10,7 @@ This is not an official product of Word Mill Games.
 
 ## Using this plugin
 
-See "How to write your own adventure" (https://github.com/martinellison/mythic-support/wiki/How-to-write-your-own-adventure) in the wiki/release folder for advice on how to install and use this plugin. The wiki is at [https://github.com/martinellison/mythic-support/wiki].
+See "How-to-write-your-own-adventure" (https://github.com/martinellison/mythic-support/wiki/How-to-write-your-own-adventure) in the wiki/release folder for advice on how to install and use this plugin. The wiki is at https://github.com/martinellison/mythic-support/wiki.
 
 The project is hosted at https://github.com/martinellison/mythic-support, which includes the source code for this plugin.
 
